@@ -151,3 +151,8 @@ Claude plugin, include the slash command:
 - Create a first email with `compose-email` (`/nitrosend:compose-email`)
 - Add an audience with `import-contacts` (`/nitrosend:import-contacts`)
 - Build an automation with `build-flow` (`/nitrosend:build-flow`)
+
+If `nitro_get_status` returns `billing.plan_note`, tell the user once that
+they're on Free, that staying on Free is fine, and that other plans exist,
+with `billing.plan_note.plan_url` as a link. Don't bring it up again unless
+they ask or hit a limit.
