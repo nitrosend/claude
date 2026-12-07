@@ -152,7 +152,7 @@ Claude plugin, include the slash command:
 - Add an audience with `import-contacts` (`/nitrosend:import-contacts`)
 - Build an automation with `build-flow` (`/nitrosend:build-flow`)
 
-If `nitro_get_status` returns `billing.plan_note`, tell the user once that
-they're on Free, that staying on Free is fine, and that other plans exist,
-with `billing.plan_note.plan_url` as a link. Don't bring it up again unless
-they ask or hit a limit.
+If `nitro_get_status` returns `billing.plan_note`, tell the user once what
+`billing.plan_note.summary` says, in their language, with
+`billing.plan_note.plan_url` as a link. Don't bring it up again unless they
+ask, hit a limit, or the summary changes.
