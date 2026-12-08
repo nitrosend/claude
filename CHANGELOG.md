@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.3.2 (2026-12-08)
+
+- A brand's automatic Nitrosend sender is `<name>@nitrosend.net`, no longer
+  `hello@<name>.nitrosend.net`. `nitrosend-setup` describes the new address
+  and selects it with `select_brand_subdomain` alone: the `local_part`
+  choice is gone, because the name is the address.
+- `send-transactional` checks with the user, or runs a dry run, before a
+  live `nitro_send_message`, which sends at once.
+- After setup, `nitrosend-setup` tells the user their plan once: it relays
+  `billing.plan_note.summary` from `nitro_get_status` in the user's
+  language with the plans link, and brings it up again only if they ask,
+  get near a limit, or the summary changes.
+
 ## 2.3.1 (2026-11-24)
 
 - The migration skills bring the old platform's opt-outs across first, as
