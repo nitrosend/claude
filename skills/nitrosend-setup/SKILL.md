@@ -151,3 +151,8 @@ Claude plugin, include the slash command:
 - Create a first email with `compose-email` (`/nitrosend:compose-email`)
 - Add an audience with `import-contacts` (`/nitrosend:import-contacts`)
 - Build an automation with `build-flow` (`/nitrosend:build-flow`)
+
+If `nitro_get_status` returns `billing.plan_note`, tell the user once what
+`billing.plan_note.summary` says, in their language, with
+`billing.plan_note.plan_url` as a link. Don't bring it up again unless they
+ask, get near a limit, or the summary changes.
