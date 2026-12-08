@@ -93,14 +93,13 @@ sender, offer these two explicit paths:
 
 1. Recommended quick start: call `nitro_manage_domains` with
    `operation: "prepare_brand_subdomain"`. This reserves the brand-matched
-   `<name>.nitrosend.net` address and creates its local sending identity under
+   `<name>@nitrosend.net` address and creates its local sending identity under
    Nitrosend's verified root. No per-brand DNS or DKIM work is needed. It
    sends no email and preserves an existing sender selection.
 2. If needed, poll `nitro_get_status` until `brand_subdomain.ready` is true.
    Only if it is not selected, call
-   `nitro_manage_domains` with `operation: "select_brand_subdomain"` and the
-   user's chosen `local_part` (default `hello`). Never infer selection from
-   readiness.
+   `nitro_manage_domains` with `operation: "select_brand_subdomain"`. Never
+   infer selection from readiness.
 3. Customer-domain alternative: use `nitro_manage_domains` with
    `operation: "add"`, show the returned DNS records, wait for the user to add
    them, then use `operation: "verify"`. It names any record still missing and
