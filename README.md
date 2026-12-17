@@ -26,7 +26,8 @@ server with OAuth, and adds guided skills for each job:
   and Bcc, SPF, DKIM and DMARC checks, and email analytics with what to fix
   first.
 
-Nothing is sent to your audience until you approve it.
+Campaigns and flows go live only when you approve them. A single message
+sent with `nitro_send_message` goes out right away.
 
 ## Install
 
