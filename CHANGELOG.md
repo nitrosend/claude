@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3.3 (2026-12-17)
+
+- The plugin's display name is `Nitrosend`. The longer name was too long
+  for the Claude plugin directory.
+
 ## 2.3.2 (2026-12-08)
 
 - A brand's automatic Nitrosend sender is `<name>@nitrosend.net`, no longer
